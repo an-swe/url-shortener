@@ -1,0 +1,8 @@
+name = "home-worker"
+compatibility_date = "2025-11-21"
+main = "src/index.ts"
+
+[[d1_databases]]
+binding = "home_db"
+database_name = "home_db"
+database_id = "e9e23626-b433-4e7c-89da-655a57f05f5a"
